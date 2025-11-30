@@ -1,0 +1,9 @@
+{
+    "input_file": "sample.txt",
+    "dest_lang": "en",
+    "module": "lab3_modules.gtrans_mod",
+    "output": "screen",
+    "max_chars": 1200,
+    "max_words": 0,
+    "max_sentences": 0
+}
